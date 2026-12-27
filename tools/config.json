@@ -1,0 +1,33 @@
+{
+ "n": 5745,
+ "name": "Personal Digital Libraries Planner",
+ "function": "Local personal digital libraries planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ef476f",
+ "layout": "shelf",
+ "port": 57450,
+ "defaults": [
+  38.0,
+  9.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned personal digital library shelves",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 24 v72 M30 24 h14 v72 H30 M50 24 h14 v72 H50 M70 30 l12-4 18 68 -12 4 Z\" fill=\"none\" stroke=\"#ef476f\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M20 102 h84\" stroke=\"#ef476f\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
