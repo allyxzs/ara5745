@@ -1,0 +1,10 @@
+name: ara5745
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Personal Digital Libraries Planner — Local personal digital libraries planner with goals, tasks, deadlines and on-device reminders (ARA 5745, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5745:
+    main: src/main.cr
